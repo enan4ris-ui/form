@@ -1,0 +1,14 @@
+@import "tailwindcss";
+* {
+  margin: 0;
+}
+/* .class {
+  display: flex;
+  flex-direction: column;
+  width: 480px;
+  min-height: 655px;
+  align-items: center;
+  justify-content: center;
+  padding: 8px;
+  background-color: rgb(247, 247, 247);
+} */
